@@ -1,0 +1,13 @@
+{
+  "platforms": [
+    {
+      "platform": "DreameVacuumPlatform",
+      "name": "Dreame Vacuum",
+      "token": "votre_token_ici",
+      "deviceId": "votre_device_id_ici",
+      "countryCode": "fr",
+      "refreshInterval": 60,
+      "debug": false
+    }
+  ]
+}
